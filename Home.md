@@ -1,7 +1,7 @@
-# Welcome to the wordFreq wiki!
+# Welcome to the WordsCount wiki!
 
 ## Features
-wordFreq counts numbers of words in a file that allows its opening, e.g. .txt, .gitignore, .xml etc.
+WordsCount counts numbers of words in a file that allows its opening, e.g. .txt, .gitignore, .xml etc.
 
 ## Usage
 ### launch 
